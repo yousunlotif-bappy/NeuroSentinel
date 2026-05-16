@@ -11,7 +11,7 @@ The project demonstrates how an enterprise can use AI while still maintaining id
 Frontend:
 
 ```text
-https://your-vercel-url.vercel.app
+https://neurosentinel-ai.vercel.app/
 ```
 
 Backend Health API:
